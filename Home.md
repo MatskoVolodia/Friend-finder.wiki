@@ -13,9 +13,9 @@
 + ADO.NET
 ---
 **Business requirements**
-
-+ Information about participants
 > fgf
++ Information about participants
+
 1. Name
 2. Surname
 3. Hometown
