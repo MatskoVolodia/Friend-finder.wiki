@@ -13,20 +13,19 @@
 + ADO.NET
 ---
 **Business requirements**
-> fgf
-+ Information about participants
 
-1. Name
-2. Surname
-3. Hometown
-4. Sex
-5. Education
-6. Favorite music genre.
-7. Favorite movie genre.
-8. Hobbies.
-9. Political views
-10. Views on smoking
-11. Views on alcohol
++ Information about participants
+> + Name
+> + Surname
+> + Hometown
+> + Sex
+> + Education
+> + Favorite music genre.
+> + Favorite movie genre.
+> + Hobbies.
+> + Political views
+> + Views on smoking
+> + Views on alcohol
 + Links to photos of network-participants. 
 + Contact info of participants.
 + Client registration.
