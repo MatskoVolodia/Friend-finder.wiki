@@ -2,7 +2,7 @@
 ---
 **Project idea**
 
-The idea of this project is to develop friends (or maybe even love :) ) finding network. 
+### The idea of this project is to develop friends (or maybe even love :) ) finding network. 
 ---
 **Frameworks/Tools to be used:**
 
@@ -15,17 +15,17 @@ The idea of this project is to develop friends (or maybe even love :) ) finding 
 **Business requirements**
 
 + Information about participants
-* Name
-* Surname
-* Hometown
-* Sex
-* Education
-* Favorite music genre.
-* Favorite movie genre.
-* Hobbies.
-* Political views
-* Views on smoking
-* Views on alcohol
+1. Name
+1. Surname
+1. Hometown
+1. Sex
+1. Education
+1. Favorite music genre.
+1. Favorite movie genre.
+1. Hobbies.
+1. Political views
+1. Views on smoking
+1. Views on alcohol
 + Links to photos of network-participants. 
 + Contact info of participants.
 + Client registration.
