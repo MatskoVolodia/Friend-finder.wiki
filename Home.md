@@ -16,16 +16,16 @@
 
 + Information about participants
 1. Name
-1. Surname
-1. Hometown
-1. Sex
-1. Education
-1. Favorite music genre.
-1. Favorite movie genre.
-1. Hobbies.
-1. Political views
-1. Views on smoking
-1. Views on alcohol
+2. Surname
+3. Hometown
+4. Sex
+5. Education
+6. Favorite music genre.
+7. Favorite movie genre.
+8. Hobbies.
+9. Political views
+10. Views on smoking
+11. Views on alcohol
 + Links to photos of network-participants. 
 + Contact info of participants.
 + Client registration.
