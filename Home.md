@@ -15,17 +15,17 @@
 **Business requirements**
 
 + Information about participants
-> + Name
-> + Surname
-> + Hometown
-> + Sex
-> + Education
-> + Favorite music genre.
-> + Favorite movie genre.
-> + Hobbies.
-> + Political views
-> + Views on smoking
-> + Views on alcohol
+> Name
+> Surname
+> Hometown
+> Sex
+> Education
+> Favorite music genre.
+> Favorite movie genre.
+> Hobbies.
+> Political views
+> Views on smoking
+> Views on alcohol
 + Links to photos of network-participants. 
 + Contact info of participants.
 + Client registration.
