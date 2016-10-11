@@ -22,6 +22,7 @@ The idea of this project is to develop friends (or maybe even love :) ) finding 
 
 + Information about participants (Name, surname, hometown, sex, education, favorite music genre, favorite movie genre, hobby, political views, views on smoking, views on alcohol).
 + Network for people to find each other based on their interests.
+
 ---
 
 **Application features**
