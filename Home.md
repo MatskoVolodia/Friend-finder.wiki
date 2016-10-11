@@ -21,11 +21,7 @@ The idea of this project is to develop friends (or maybe even love :) ) finding 
 **Business requirements**
 
 + Information about participants (Name, surname, hometown, sex, education, favorite music genre, favorite movie genre, hobby, political views, views on smoking, views on alcohol).
-+ Links to photos of network-participants. 
-+ Contact info of participants.
-+ Client registration.
-+ Check whether all the information and links are valid.
-
++ Network for people to find each other based on their interests.
 ---
 
 **Application features**
